@@ -22,7 +22,7 @@ name: "Guillaume Gautier"
 description: "Personal web page"
 github: [metadata]
 url: "https://guilgautier.github.io"
-baseurl: # the subpath of your site, e.g. "/blog"
+baseurl: "" # the subpath of your site, e.g. "/blog"
 repository: "guilgautier/guilgautier.github.io"
 teaser: # path of fallback teaser image, e.g. "/assets/images/500x300.png"
 logo: # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
