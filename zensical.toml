@@ -1,0 +1,32 @@
+[project]
+site_name = "Guillaume Gautier"
+site_url = "https://guilgautier.github.io/"
+site_description = "Personal website of Guillaume Gautier."
+site_author = "Guillaume Gautier"
+repo_url = "https://github.com/guilgautier/guilgautier.github.io"
+repo_name = "guilgautier/guilgautier.github.io"
+docs_dir = "docs"
+site_dir = "site"
+
+nav = [
+  { "About" = "index.md" },
+  { "Research" = "research.md" },
+  { "Teaching" = "teaching.md" },
+  { "Code" = "code.md" },
+  { "CV" = "cv.md" },
+]
+
+[project.plugins.git-revision-date-localized]
+enable_creation_date = false
+
+[project.theme]
+palette = [
+  { scheme = "default", toggle = { icon = "material/brightness-7", name = "Switch to dark mode" } },
+  { scheme = "slate", toggle = { icon = "material/brightness-4", name = "Switch to light mode" } },
+]
+
+[project.markdown_extensions]
+attr_list = {}
+toc = { toc_depth = 2 }
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
