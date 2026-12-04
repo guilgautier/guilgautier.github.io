@@ -22,7 +22,7 @@ uv run zensical build --clean
 ## Deployment
 
 The GitHub Actions workflow builds and deploys the site to GitHub Pages when
-changes are pushed to `master` or `main`. In the repository's **Settings → Pages**, set
+changes are pushed to `main`. In the repository's **Settings → Pages**, set
 the build and deployment source to **GitHub Actions**.
 
 Page sources live directly under `docs/`. Images, papers, and the current CV
