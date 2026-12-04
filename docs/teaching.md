@@ -4,7 +4,7 @@
 
 ## Courses (137h)
 
-### *Python*. **M2 Data Science and Artificial Intelligence** (16h)
+### *Python* · **M2 Data Science and Artificial Intelligence** (16h)
 
 **École Centrale de Lille**, 2021. Course lead:
 [Pierre Chainais](http://pierrechainais.ec-lille.fr/).
@@ -14,7 +14,7 @@ packaging, and documentation.
 
 **Contribution:** Prepared the entire [:simple-github: course material](https://github.com/guilgautier/sdia-python).
 
-### *Data Mining*. **M1 Mathematics and Finance** (15h)
+### *Data Mining* · **M1 Mathematics and Finance** (15h)
 
 **Université de Lille**, 2019. Course lead:
 [Émilie Kaufmann](https://emiliekaufmann.github.io/).
@@ -25,7 +25,7 @@ decision trees, SVMs, and unsupervised learning.
 **Contribution:** Reworked the original PDF/R practical exercises as Python
 notebooks using scikit-learn.
 
-### *Analysis for Engineers*. **L3 Centrale Lille** (50h)
+### *Analysis for Engineers* · **L3 Centrale Lille** (50h)
 
 **École Centrale de Lille**, 2017–2018. Course lead:
 [Augustin Mouze](http://math.univ-lille1.fr/~mouze/Bienvenue.html).
@@ -37,7 +37,7 @@ and topology (10h).
 
 **Contribution:** Prepared the refresher course and its exercise sheets.
 
-### *Signal Processing*. **L3 Centrale Lille** (56h)
+### *Signal Processing* · **L3 Centrale Lille** (56h)
 
 **École Centrale de Lille**, 2017. Course lead:
 [Pierre Chainais](http://pierrechainais.ec-lille.fr/).
@@ -47,9 +47,9 @@ sampling theory.
 
 ## Supervision (4 M2, 1 M1)
 
-### *Graphs in Machine Learning class project*. **M2 [MVA](https://www.master-mva.com/), ENS Paris-Saclay** (4 M2)
+### *Graphs in Machine Learning class project* · **M2 [MVA](https://www.master-mva.com/)**
 
-2017–2019. Course lead: [Michal Valko](https://misovalko.github.io/).
+**ENS Paris-Saclay**, 2017–2019. Course lead: [Michal Valko](https://misovalko.github.io/).
 
 Individual or duo projects accounting for 60% of the course grade:
 
@@ -71,9 +71,9 @@ Individual or duo projects accounting for 60% of the course grade:
   Review and implement sampling algorithms for uniform and non-uniform
   spanning trees on graphs.
 
-### *Research project*. **M1 Centrale Lille, École Centrale de Lille** (1 M1)
+### *Research project* · **M1 Centrale Lille**
 
-2017.
+**École Centrale de Lille**, 2017.
 
 Individual research project conducted over 64 hours.
 

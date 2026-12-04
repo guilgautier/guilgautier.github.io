@@ -7,7 +7,7 @@
 
 ## Publications
 
-### Journal articles
+### Journals
 
 1. D. Hawat, **G. Gautier**, R. Bardenet, and R. Lachièze-Rey.
 *On estimating the structure factor of a point process, with applications to hyperuniformity*.
@@ -33,7 +33,7 @@
     · [:simple-arxiv: arXiv](https://arxiv.org/abs/1809.07258)
     · [:simple-github: code](https://github.com/guilgautier/DPPy)
 
-### Conference papers
+### Conferences
 
 1. **G. Gautier**, R. Bardenet, and M. Valko.
 *On two ways to use determinantal point processes for Monte Carlo integration*.
@@ -56,7 +56,7 @@
     · [:material-presentation: slides](/assets/pdfs/GaBaVa17_slides.pdf)
     · [:material-image: poster](/assets/pdfs/GaBaVa17_poster.pdf)
 
-### Workshop papers
+### Workshops
 
 1. **G. Gautier**, R. Bardenet, and M. Valko.
 *On two ways to use determinantal point processes for Monte Carlo integration*.
